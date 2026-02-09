@@ -1,0 +1,15 @@
+[
+  "skill_match_ratio",
+  "skill_match_count",
+  "nice_skill_match",
+  "cv_it_years",
+  "experience_gap",
+  "experience_meets_req",
+  "education_gap",
+  "has_leadership",
+  "certifications_count",
+  "career_progression",
+  "company_count",
+  "project_complexity",
+  "job_seniority"
+]

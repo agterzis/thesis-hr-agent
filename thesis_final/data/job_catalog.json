@@ -1,0 +1,131 @@
+{
+    "jobs": [
+        {
+            "job_id": "JOB_ML_01",
+            "title": "Machine Learning Engineer (Junior–Mid)",
+            "role_family": "Data / Machine Learning",
+            "seniority_level": "Junior–Mid",
+            "description": "Η θέση αφορά ανάπτυξη και εφαρμογή μοντέλων μηχανικής μάθησης σε πραγματικά δεδομένα. Ο ρόλος εστιάζει σε ανάλυση δεδομένων, εκπαίδευση μοντέλων και ερμηνεία αποτελεσμάτων.",
+            "core_skills": [
+                "Python",
+                "Machine Learning",
+                "Data Analysis",
+                "Pandas",
+                "Scikit-learn"
+            ],
+            "nice_to_have": [
+                "Deep Learning",
+                "TensorFlow",
+                "PyTorch",
+                "SQL",
+                "Model Evaluation"
+            ],
+            "keywords": [
+                "machine learning",
+                "ml",
+                "data science",
+                "python",
+                "models"
+            ]
+        },
+        {
+            "job_id": "JOB_BACKEND_01",
+            "title": "Backend Developer (Junior–Mid)",
+            "role_family": "Backend / Software Development",
+            "seniority_level": "Junior–Mid",
+            "description": "Η θέση αφορά ανάπτυξη backend συστημάτων και APIs. Ο υποψήφιος θα συμμετέχει στην υλοποίηση επιχειρησιακής λογικής και στη διασύνδεση με βάσεις δεδομένων.",
+            "core_skills": [
+                "Python",
+                "Java",
+                "Node.js",
+                "REST APIs",
+                "SQL"
+            ],
+            "nice_to_have": [
+                "Django",
+                "Spring",
+                "Docker",
+                "Git"
+            ],
+            "keywords": [
+                "backend",
+                "server",
+                "api",
+                "software development"
+            ]
+        },
+        {
+            "job_id": "JOB_FRONTEND_01",
+            "title": "Frontend Developer (Junior–Mid)",
+            "role_family": "Frontend / Web Development",
+            "seniority_level": "Junior–Mid",
+            "description": "Η θέση αφορά ανάπτυξη διεπαφών χρήστη για web εφαρμογές. Ο ρόλος εστιάζει στη δημιουργία λειτουργικών και φιλικών προς τον χρήστη interfaces.",
+            "core_skills": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Frontend Framework"
+            ],
+            "nice_to_have": [
+                "React",
+                "Angular",
+                "Vue",
+                "Responsive Design"
+            ],
+            "keywords": [
+                "frontend",
+                "web",
+                "ui",
+                "javascript"
+            ]
+        },
+        {
+            "job_id": "JOB_DEVOPS_01",
+            "title": "DevOps Engineer (Junior–Mid)",
+            "role_family": "DevOps / Cloud",
+            "seniority_level": "Junior–Mid",
+            "description": "Η θέση αφορά υποστήριξη και αυτοματοποίηση υποδομών ανάπτυξης λογισμικού. Ο ρόλος εστιάζει σε CI/CD pipelines και βασικές cloud υποδομές.",
+            "core_skills": [
+                "Linux",
+                "CI/CD",
+                "Docker",
+                "Cloud Basics"
+            ],
+            "nice_to_have": [
+                "Kubernetes",
+                "AWS",
+                "Azure",
+                "Monitoring"
+            ],
+            "keywords": [
+                "devops",
+                "cloud",
+                "infrastructure",
+                "ci cd"
+            ]
+        },
+        {
+            "job_id": "JOB_IT_01",
+            "title": "IT Infrastructure / Support (Junior–Mid)",
+            "role_family": "IT Infrastructure / Systems",
+            "seniority_level": "Junior–Mid",
+            "description": "Η θέση αφορά τεχνική υποστήριξη και διαχείριση υποδομών πληροφορικής. Περιλαμβάνει troubleshooting και βασική διαχείριση συστημάτων.",
+            "core_skills": [
+                "Operating Systems",
+                "Networking Basics",
+                "Troubleshooting"
+            ],
+            "nice_to_have": [
+                "Scripting",
+                "Security Basics",
+                "Helpdesk Tools"
+            ],
+            "keywords": [
+                "it support",
+                "systems",
+                "infrastructure",
+                "networking"
+            ]
+        }
+    ]
+}

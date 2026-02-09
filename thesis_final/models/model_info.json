@@ -1,0 +1,36 @@
+{
+  "model_name": "XGBoost Balanced",
+  "test_accuracy": 0.7698412698412699,
+  "test_f1": 0.7712724434035909,
+  "n_features": 13,
+  "features": [
+    "skill_match_ratio",
+    "skill_match_count",
+    "nice_skill_match",
+    "cv_it_years",
+    "experience_gap",
+    "experience_meets_req",
+    "education_gap",
+    "has_leadership",
+    "certifications_count",
+    "career_progression",
+    "company_count",
+    "project_complexity",
+    "job_seniority"
+  ],
+  "labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "class_weight": "balanced (sample_weight)",
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": 4,
+    "learning_rate": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.0
+  }
+}

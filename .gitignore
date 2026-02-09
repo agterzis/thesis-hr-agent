@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment variables - NEVER commit!
+.env
+*.env
+
+# ADK session cache
+.adk/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Thesis text files (not code)
+thesis_final/Chapter_*.txt
+thesis_final/Chapter_*.md
+thesis_final/*.pdf
+
+# Duplicate/old folders
+thesis_final/agent/
+thesis_final/tools/
+
+# LLM conversation logs
+LLM Conversations/
+*Συνομιλία*.txt
+
+# PDF slides and drafts
+Διαφάνειες ADK*/
+Συγγραφή-ΔΙΠΛΩΜΑΤΙΚΗΣ*.pdf
+
+# Large checkpoint files (optional - uncomment if needed)
+# thesis_final/data/processed/*_checkpoint.json
+
+# Evaluation experiments
+thesis_final/evaluation/
+thesis_final/test_scenarios/
